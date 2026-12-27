@@ -1,0 +1,12 @@
+.pio/
+__pycache__/
+*.sqlite*
+*.db
+.venv/
+.env
+wifi_local.h
+build/
+*.kicad_prl
+*.kicad_pro
+*-backups/
+*.lck
