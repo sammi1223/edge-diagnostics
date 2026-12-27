@@ -17,7 +17,7 @@ def telemetry(db, node, boot):
 
 
 def electrical(rail_v=None, rise_ns=None, sda_ohm=None):
-    """Minimum rail under load, 30–70% rise and unpowered J1.3 to J2.3 resistance."""
+    """Minimum rail under load, 30–70% rise and unpowered J1.2 to J2.2 resistance."""
     result = {}
     for name, value in (("rail_v", rail_v), ("rise_ns", rise_ns), ("sda_ohm", sda_ohm)):
         if value is None:
